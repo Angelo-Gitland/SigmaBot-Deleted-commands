@@ -84,3 +84,5 @@ This project is licensed under the MIT License. You are free to use, copy and mo
 ## Credits
 
 Made by **LLH Lua Land**. Feel free to open an issue if something doesn't work.
+
+Discord Support: discord.gg/Zame2JAGDr
